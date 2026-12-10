@@ -1,0 +1,6 @@
+package-as: HunterSmart
+
+ignore:
+  - README.md
+  - .gitignore
+  - .pkgmeta
