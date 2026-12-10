@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: HunterSmart
+## Notes: Quality-of-life tools for Hunters on WoW: Forever: range and dead zone indicator, dead zone timer, pet threat, mob immunity notes and time-to-out-of-mana.
+## Author: Yellmourn
+## Version: 1.60.1
+## SavedVariables: HunterSmartDB
+## IconTexture: Interface\Icons\Ability_Hunter_SniperShot
+## AddonCompartmentFunc: HunterSmart_OnAddonCompartmentClick
+## Category: Smart Addons
+## X-Category: Smart Addons
+## X-Client: WoW: Forever
+
+Core.lua
+Widgets.lua
+Data\Immunities.lua
+Modules\Range.lua
+Modules\Deadzone.lua
+Modules\PetThreat.lua
+Modules\Immunity.lua
+Modules\Mana.lua
+Options.lua
